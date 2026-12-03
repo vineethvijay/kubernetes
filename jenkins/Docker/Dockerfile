@@ -1,4 +1,4 @@
-from jenkins/jenkins:2.150.2
+from jenkins/jenkins:2.593
 
 # Distributed Builds plugins
 RUN /usr/local/bin/install-plugins.sh ssh-slaves
