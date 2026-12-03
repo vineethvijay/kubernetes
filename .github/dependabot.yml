@@ -8,16 +8,15 @@ updates:
       timezone: "Europe/Amsterdam"
     cooldown:
       default-days: 0
-
-open-pull-requests-limit: 10
-groups:
-  npm-minor-patch:
-    update-types:
-      - "minor"
-      - "patch"
-  npm-major:
-    update-types:
-      - "major"
+    open-pull-requests-limit: 10
+    groups:
+      npm-minor-patch:
+        update-types:
+          - "minor"
+          - "patch"
+      npm-major:
+        update-types:
+          - "major"
   - package-ecosystem: "docker"
     directories:
       - "/jenkins/Docker"
@@ -31,13 +30,12 @@ groups:
       timezone: "Europe/Amsterdam"
     cooldown:
       default-days: 0
-
-open-pull-requests-limit: 10
-groups:
-  docker-minor-patch:
-    update-types:
-      - "minor"
-      - "patch"
-  docker-major:
-    update-types:
-      - "major"
+    open-pull-requests-limit: 10
+    groups:
+      docker-minor-patch:
+        update-types:
+          - "minor"
+          - "patch"
+      docker-major:
+        update-types:
+          - "major"
